@@ -1,0 +1,49 @@
+#app {
+  position: relative;
+  text-align: center;
+  background-color: #000;
+  color: white;
+  height: 100vh;
+}
+
+#camera {
+  object-fit: cover;
+}
+
+#captureButton {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 30px;
+  background: rgba(255, 255, 255, 0.7);
+  border: none;
+  padding: 15px;
+  border-radius: 50%;
+}
+
+#predictionPanel {
+  position: absolute;
+  bottom: 80px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.7);
+  color: black;
+  padding: 20px;
+}
+
+#audioButton {
+  background: #111;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+}
+
+#closeButton {
+  background: red;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  margin-left: 10px;
+}

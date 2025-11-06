@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Museum AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <h1>Art Museum AI</h1>
+        <video id="camera" width="100%" height="100%" autoplay></video>
+        <button id="captureButton">📸 Capture</button>
+
+        <div id="predictionPanel" style="display:none;">
+            <h2>Prediction: <span id="prediction"></span></h2>
+            <p id="description">Loading...</p>
+            <button id="audioButton">🔊 Listen</button>
+            <button id="closeButton">❌ Close</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
